@@ -68,12 +68,8 @@ public class ZoomClient implements ClientModInitializer {
             return;
         }
 
-        // adjust zoom level by scroll amount
-        if (scrollAmount > 0) {
-            currentZoomLevel *= ZOOM_SCROLL_MULTIPLIER;
-        } else if (scrollAmount < 0) {
-            currentZoomLevel /= ZOOM_SCROLL_MULTIPLIER;
-        }
+        // adjust zoom level proportionally to scroll amount
+        currentZoomLevel *= Math.pow(ZOOM_SCROLL_MULTIPLIER, scrollAmount);
 
         // clamp zoom level to valid range
         currentZoomLevel = Math.max(MIN_ZOOM_LEVEL, Math.min(MAX_ZOOM_LEVEL, currentZoomLevel));

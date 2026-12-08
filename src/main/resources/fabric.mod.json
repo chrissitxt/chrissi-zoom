@@ -7,8 +7,8 @@
   "authors": ["chrissi"],
   "contact": {
     "homepage": "https://chrissitxt.me/",
-    "sources": "https://github.com/chrissitxt/chrissi-nightvision",
-    "issues": "https://github.com/chrissitxt/chrissi-nightvision/issues"
+    "sources": "https://github.com/chrissitxt/chrissi-zoom",
+    "issues": "https://github.com/chrissitxt/chrissi-zoom/issues"
   },
   "license": "MIT",
   "icon": "assets/chrissi-zoom/icon.png",
@@ -18,8 +18,8 @@
   },
   "mixins": ["chrissi-zoom.mixins.json"],
   "depends": {
-    "fabricloader": ">=0.19.5",
-    "minecraft": ">=26.3",
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.4",
     "java": ">=25",
     "fabric-api": "*"
   }
